@@ -4,7 +4,8 @@ import SignUpPage from "./pages/signUp.jsx";
 import ErrorPage from "./pages/error.jsx";
 import DashboardPage from "./pages/dashboard.jsx";
 import BalancePage from "./pages/balance.jsx";
-import { createBrowserRouter, RouterProvider, Link } from "react-router-dom";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { Toaster } from "react-hot-toast";
 
 function App() {
   const myRouter = createBrowserRouter([
@@ -29,6 +30,10 @@ function App() {
 
   return (
     <>
+      {/* TOAST GLOBAL */}
+      <Toaster position="bottom-left" />
+
+      {/* ROUTER */}
       <RouterProvider router={myRouter} />
     </>
   );
